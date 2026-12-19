@@ -443,12 +443,12 @@
         "path": "plugins/gscdump"
       },
       "description": "Google Search Console data for agents",
-      "version": "0.1.0",
+      "version": "0.2.2",
       "author": {
         "name": "Harlan Wilton",
-        "url": "https://harlanzw.com"
+        "url": "https://gscdump.com"
       },
-      "homepage": "https://gscdump.com",
+      "homepage": "https://gscdump.com/mcp/claude",
       "repository": "https://github.com/harlan-zw/gscdump",
       "keywords": [
         "google-search-console",
